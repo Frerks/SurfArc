@@ -149,11 +149,11 @@ is what lets the numbers exist.
 ```
 git clone https://github.com/Frerks/SurfArc.git
 cd SurfArc
-npm install
+npm ci
 npm run dev
 ```
 
-Open the dev server, connect Rabby or MetaMask, let it add Arc testnet (chain 5042002, RPC
+Open [http://localhost:3000](http://localhost:3000) and connect Rabby or MetaMask, let it add Arc testnet (chain 5042002, RPC
 `https://rpc.testnet.arc.network`). Reads are free; a buy needs a little testnet USDC and one
 approval. Empty break? Hit `SUBMIT TEST REPORT` to seed a read, then pull it back.
 
